@@ -1,0 +1,17 @@
+{
+ "name": "vlm_got_ocr2",
+ "group": "VLM_A",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "stable, accuracy above chance",
+ "metric": "word read accuracy (100 synthetic 6-letter word images)",
+ "value": 0.99,
+ "chance": 0.05,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.011,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-31 08:56",
+ "notes": "GOT-OCR 2.0 (Wei et al. 2024); weights stepfun-ai/GOT-OCR-2.0-hf; examples ['xp i j cp', 'kzhehi', 'i ok n mt']; pass threshold 0.05 (chance about 0); seed 777"
+}
